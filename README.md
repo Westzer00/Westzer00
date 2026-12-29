@@ -55,7 +55,7 @@
       <p></p>
       <p>🔎 <strong>문제</strong> — 음성인식 결과에서 기관명·금액 등 핵심 정보의 오인식 발생</p>
       <p>👩‍💻 <strong>개인 구현</strong> — 오류 의심 구간 선별 로직, 화자 정렬 및 원음 비교·수정용 검수 UI 개발</p>
-      <p>📊 <strong>개인 담당</strong> — 음성 509건 처리 및 오류 의심 구간 5,152개 선별. <strong>최종 Gold 데이터셋 398건 단독 구축</strong></p>
+      <p>📊 <strong>개인 담당</strong> — 원본 음성 511건의 검수 업무 및 오류 의심 구간 5,152개 선별. <strong>최종 Gold 데이터셋 398건 단독 구축</strong></p>
       <p><a href="https://github.com/Westzer00/voice-phishing-stt-qc-pipeline/blob/main/src/qc_router.py">오류 선별 코드</a> · <a href="https://github.com/Westzer00/voice-phishing-stt-qc-pipeline">실행 방법</a> · <a href="https://github.com/Westzer00/voice-phishing-stt-qc-pipeline/actions">자동 테스트</a></p>
     </td>
   </tr>
